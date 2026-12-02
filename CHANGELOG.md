@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.0.1
 
 - Fixed the badge showing old counts: while you stood idle, the game could hand back a copy of the companion's file from minutes earlier, so the badge popped up for notifications you'd already read, and was slow to clear. Slacker now gets a fresh reading every time, and skips any stale copy.
 - A new notification now gets a much louder alert: three rounds of a bright flash, a red ring rippling out from the icon, and the bubble bouncing. The slow pulse afterwards stays on as a quieter reminder until you've read it.
+- macOS: the companion reads Slack's Dock badge again on newer macOS versions, where it had stopped seeing notifications. When opened from Finder it now logs to `~/Library/Caches/Slacker/companion.log`, and opening a newer download updates the installed copy in place.
 
 ## 1.0.0
 
